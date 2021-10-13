@@ -5,7 +5,7 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 
 |Nombre   |Ubicación (url/directorio)   |Proposito   |
 |---|---|---|
-|MISW4201-202114-Grupo04   |[Repositorio GitHub](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04)| Código backend y frontend   |
+|Grupo MISOAplicacionesMoviles   |[Repositorio GitHub](https://github.com/ivan1016017/MISOAplicacionesMoviles)| Código backend y frontend   |
   
 ### Ramas
 ---
