@@ -5,7 +5,7 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 
 |Nombre   |Ubicación (url/directorio)   |Proposito   |
 |---|---|---|
-|Grupo MISOAplicacionesMoviles   |[Repositorio GitHub](https://github.com/ivan1016017/MISOAplicacionesMoviles)| Código backend y frontend   |
+|Grupo MISOAplicacionesMoviles   |[Repositorio GitHub](https://github.com/ivan1016017/MISOAplicacionesMoviles)| Código frontend   |
   
 ### Ramas
 ---
