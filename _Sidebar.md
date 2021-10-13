@@ -13,7 +13,7 @@
 
 ------------
 ### Requerimientos
-* [Historias de Usuario](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/wiki/Historias-de-Usuario)
+* [Historias de Usuario](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Historias-de-Usuario)
 ------------
 ### Seguimiento y Control
 * [Canvas de equipo](https://miro.com/app/board/o9J_l1lduFo=/)
