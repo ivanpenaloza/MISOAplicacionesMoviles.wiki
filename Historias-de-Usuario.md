@@ -2,18 +2,18 @@
 
 | Id   | Nombre                                              | Resumen                                                                                                      | Detalla | Revisa |
 | ---- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
-| HU01 | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |         |        |
-| HU02 | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |         |        |
-| HU03 | Consultar el listado de artista                     | Como usuario visitante quiero ver el listado de artista para escoger los que más me interesan                |         |        |
-| HU04 | Consultar la información detallada de un artista     | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él               |         |        |
-| HU05 | Consultar listado de coleccionistas                 | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |         |        |
-| HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           |         |        |
+| [HU01](https://ionicagile.atlassian.net/browse/NCPRJCT-102) | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |         |        |
+| [HU02](https://ionicagile.atlassian.net/browse/NCPRJCT-103) | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |         |        |
+| [HU03](https://ionicagile.atlassian.net/browse/NCPRJCT-104) | Consultar el listado de artista                     | Como usuario visitante quiero ver el listado de artista para escoger los que más me interesan                |         |        |
+| [HU04](https://ionicagile.atlassian.net/browse/NCPRJCT-105)  | Consultar la información detallada de un artista     | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él               |         |        |
+| [HU05](https://ionicagile.atlassian.net/browse/NCPRJCT-106)  | Consultar listado de coleccionistas                 | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |         |        |
+| [HU06](https://ionicagile.atlassian.net/browse/NCPRJCT-107)  | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           |         |        |
 
 
 | Id   | Nombre                        | Resumen                                                                                                           | Detalla | Revisa |
 | ---- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------- | ------ |
-| HU07 | Crear un álbum                | Como coleccionista quiero agregar un álbum al listado                                                             |         |        |
-| HU08 | Asociar tracks con un álbum   | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                                   |         |        |
+| [HU07](https://ionicagile.atlassian.net/browse/NCPRJCT-108)  | Crear un álbum                | Como coleccionista quiero agregar un álbum al listado                                                             |         |        |
+| [HU08](https://ionicagile.atlassian.net/browse/NCPRJCT-109)  | Asociar tracks con un álbum   | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                                   |         |        |
 | HU09 | Comentar un álbum             | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión                                         |         |        |
 | HU10 | Agregar artistas favoritos     | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales |         |        |
 | HU11 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo                                   |         |        |
