@@ -1,13 +1,13 @@
 ### Sprint 1
 * [Repositorio](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Flujo-de-trabajo)
-* [Backlog/Planeacion](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/actions)
+* [Backlog/Planeacion](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-1)
 * [Diseño UX/UI](https://github.com/wpaezc/images/blob/master/riesgos.xlsx?raw=true)
 * [Retrospectiva](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/wiki/Calculo-de-velocidad)
 
 
 ### Sprint 2
 * [Repositorio](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Flujo-de-trabajo)
-* [Backlog/Planeacion](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/actions)
+* [Backlog/Planeacion](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-2)
 * [Diseño UX/UI](https://github.com/wpaezc/images/blob/master/riesgos.xlsx?raw=true)
 * [Retrospectiva](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/wiki/Calculo-de-velocidad)
 * [Mapa de historias de usuario](https://miro.com/app/board/o9J_l1Md5Lk=/)
@@ -15,7 +15,7 @@
 
 ### Sprint 3
 * [Repositorio](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Flujo-de-trabajo)
-* [Backlog/Planeacion](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/actions)
+* [Backlog/Planeacion](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-3)
 * [Diseño UX/UI](https://github.com/wpaezc/images/blob/master/riesgos.xlsx?raw=true)
 * [Retrospectiva](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/wiki/Calculo-de-velocidad)
 
