@@ -1,5 +1,5 @@
 ### Otros
-* [Flujo de trabajo](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/wiki/Flujo-de-trabajo)
+* [Flujo de trabajo](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Flujo-de-trabajo)
 * [Github Actions](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/actions)
 * [Identificación de riesgos](https://github.com/wpaezc/images/blob/master/riesgos.xlsx?raw=true)
 * [Sprint 1 - Calculo de velocidad](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo04/wiki/Calculo-de-velocidad)
