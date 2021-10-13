@@ -1,4 +1,4 @@
-## Proyecto Aplicacion Movil, Vinilo
+## Proyecto Aplicacion Movil, Vinilos
 ### Integrantes
 
 | Nombre                              |                                |
