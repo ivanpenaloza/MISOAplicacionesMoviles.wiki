@@ -1,4 +1,4 @@
-# Backlog/planeación-Sprint 1
+# Sprint 1 - Backlog
 
 El backlog de historias de usuario se pueden encontrar en el siguiente link en Jira [Sprint 1](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/backlog). 
 
