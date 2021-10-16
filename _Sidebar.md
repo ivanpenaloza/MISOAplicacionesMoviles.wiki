@@ -3,7 +3,7 @@
 * [Projecto en Jira](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2)
 
 ### Sprint 1
-* [Sprint Backlog/Planeacion](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-1)
+* [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-1)
 * [Diseño UX/UI](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/UX-UI-Design-Sprint-1)
 * [Retrospectiva]()
 
