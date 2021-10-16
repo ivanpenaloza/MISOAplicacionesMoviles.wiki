@@ -1,6 +1,7 @@
 ### General
 * [Repositorio](https://github.com/ivan1016017/MISOAplicacionesMoviles)
 * [Projecto en Jira](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2)
+* [Product Backlog](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/backlog)
 
 ### Sprint 1
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-1---Backlog)
