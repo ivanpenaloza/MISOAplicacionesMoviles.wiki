@@ -8,12 +8,12 @@
 * [Retrospectiva]()
 
 ### Sprint 2
-* [Sprint Backlog/Planeacion](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-2)
+* [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-2)
 * [Diseño UX/UI](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/UX-UI-Design-Sprint-2)
 * [Retrospectiva]()
 
 ### Sprint 3
-* [Sprint Backlog/Planeacion](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-3)
+* [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Backlog-planeacion-Sprint-3)
 * [Diseño UX/UI](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/UX-UI-Design-Sprint-3)
 * [Retrospectiva]()
 
