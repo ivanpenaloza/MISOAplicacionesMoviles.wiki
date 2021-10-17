@@ -5,7 +5,7 @@ El backlog de historias de usuario se pueden encontrar en el siguiente link en J
 Tambien decidimos incluir la tabla de historias de usuario con sus respectivos links en Jira. En cada historia de usuario en Jira se encuentra el resumen y el diseño asociado.
 
 
-### Listado de historias de usuario del Sprint 1
+### Listado de historias de usuario del Sprint 2
 
 | Id   | Nombre                                              | Resumen                                                                                                      |
 | ---- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
