@@ -9,5 +9,5 @@ Tambien decidimos incluir la tabla de historias de usuario con sus respectivos l
 
 | Id   | Nombre                                              | Resumen                                                                                                      |
 | ---- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| [HU07](https://ionicagile.atlassian.net/browse/NCPRJCT-105) |Consultar la información detallada de un artista                       |Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el|
-| [HU08](https://ionicagile.atlassian.net/browse/NCPRJCT-106) |Consultar listado de coleccionistas      |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese|
+| [HU07](https://ionicagile.atlassian.net/browse/NCPRJCT-108) |Crear un álbum                      |Como coleccionista quiero agregar un álbum al listado|
+| [HU08](https://ionicagile.atlassian.net/browse/NCPRJCT-109) |Asociar tracks con un album      |Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|
