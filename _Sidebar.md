@@ -1,6 +1,6 @@
 ### General
 * [Repositorio](https://github.com/ivan1016017/MISOAplicacionesMoviles)
-* [Projecto en Jira](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2)
+* [Tablero en Jira](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2)
 * [Product Backlog](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/backlog)
 * [Diseño UX/UI](https://www.figma.com/proto/lKQIfIM0D3jlHGf0ItZdbu/MusicApp)
 * [Retrospectiva Inception]()
