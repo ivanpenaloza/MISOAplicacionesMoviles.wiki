@@ -1,7 +1,7 @@
 ## Proyecto Aplicacion Movil, Vinilos
 
 ### Importante:
-En el tablero de Jira aún no figuran las historias en la columna TODO dado que estas se incluirán cuando se de inicio al Sprint 1. De momento todas las historias están en el Backlog en sus respectivos sprints. 
+En el tablero de Jira aún no figuran las historias en la columna TODO dado que estas se incluirán cuando se de inicio al Sprint1. De momento todas las historias están en el Backlog en sus respectivos sprints. 
 
 ### Integrantes
 
