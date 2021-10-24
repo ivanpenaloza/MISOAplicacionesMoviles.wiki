@@ -3,7 +3,7 @@
 * [Tablero en Jira](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2)
 * [Product Backlog](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/backlog)
 * [Diseño UX/UI](https://www.figma.com/proto/lKQIfIM0D3jlHGf0ItZdbu/MusicApp)
-* [Retrospectiva Inception](https://uniandes-edu-co.zoom.us/rec/share/rQ_s3iGCeiEP9oBoijnCmFdA7tsROibCgTWVQeyg9mgJ5i2-CYbEJUaRwaU9__Rf.LFib4liFJuhF9wPS?startTime=1634514460000)
+* [Retrospectiva Inception Semana 1](https://uniandes-edu-co.zoom.us/rec/share/rQ_s3iGCeiEP9oBoijnCmFdA7tsROibCgTWVQeyg9mgJ5i2-CYbEJUaRwaU9__Rf.LFib4liFJuhF9wPS?startTime=1634514460000)
 * [Contrato de equipo](https://docs.google.com/document/d/12CQ0UeyWqVKA0YrMXp-42FoLNmoafYy1asMad1J7POY/edit?usp=sharing)
 
 ### Sprint 1
