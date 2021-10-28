@@ -9,6 +9,7 @@
 
 ### Sprint 1
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-1---Backlog)
+* [Reunión semana 1](https://uniandes-edu-co.zoom.us/rec/play/TAfmuQ2y7GXTptgYjk736E_2PLYUT27NQU5Vmw6knN6gX3cCzTeEn5LwQWCzDYBzoF8Zn34wzYxTTyJQ.iR9NCuaBkvMCI2us?startTime=1635288170000&_x_zm_rtaid=mQhLrMU1RpW_nM-WnTOeeQ.1635432705761.3b2d11c97f329fae9313b0dafae27f31&_x_zm_rhtaid=958)
 * [Retrospectiva]()
 
 ### Sprint 2
