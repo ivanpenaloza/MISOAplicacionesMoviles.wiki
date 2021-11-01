@@ -5,9 +5,12 @@
 * [Diseño UX/UI](https://www.figma.com/proto/lKQIfIM0D3jlHGf0ItZdbu/MusicApp)
 * [Reunión Inception Semana 1](https://uniandes-edu-co.zoom.us/rec/share/rQ_s3iGCeiEP9oBoijnCmFdA7tsROibCgTWVQeyg9mgJ5i2-CYbEJUaRwaU9__Rf.LFib4liFJuhF9wPS?startTime=1634514460000)
 * [Reunión Inception Semana 2](https://uniandes-edu-co.zoom.us/rec/share/eq-NsV6dgkE656dstq0j5umTonh8-HTMO1W2yBb3RkDqDTMlCKG8GPCCiTL3u9zc.CeAqImDdpX1rhnIo?startTime=1634683000000)
+* [Retrospectiva Inception](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-Inception)
+
+### Documentos
 * [Contrato de equipo](https://docs.google.com/document/d/12CQ0UeyWqVKA0YrMXp-42FoLNmoafYy1asMad1J7POY/edit?usp=sharing)
 * [Estrategia de pruebas](https://docs.google.com/document/d/1gZ_tSqUW_vE1_bo0CKmEUF_E_YubbfE1t_Kr6aNG2vQ/edit?usp=sharing)
-* [Retrospectiva Inception](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-Inception)
+
 
 ### Sprint 1
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-1---Backlog)
