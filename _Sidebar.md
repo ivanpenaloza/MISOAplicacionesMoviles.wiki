@@ -7,17 +7,19 @@
 * [Reunión Inception Semana 2](https://uniandes-edu-co.zoom.us/rec/share/eq-NsV6dgkE656dstq0j5umTonh8-HTMO1W2yBb3RkDqDTMlCKG8GPCCiTL3u9zc.CeAqImDdpX1rhnIo?startTime=1634683000000)
 * [Contrato de equipo](https://docs.google.com/document/d/12CQ0UeyWqVKA0YrMXp-42FoLNmoafYy1asMad1J7POY/edit?usp=sharing)
 * [Estrategia de pruebas](https://docs.google.com/document/d/1gZ_tSqUW_vE1_bo0CKmEUF_E_YubbfE1t_Kr6aNG2vQ/edit?usp=sharing)
+* [Retrospectiva Inception](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-Inception)
 
 ### Sprint 1
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-1---Backlog)
 * [Reunión semana 1](https://uniandes-edu-co.zoom.us/rec/play/TAfmuQ2y7GXTptgYjk736E_2PLYUT27NQU5Vmw6knN6gX3cCzTeEn5LwQWCzDYBzoF8Zn34wzYxTTyJQ.iR9NCuaBkvMCI2us?startTime=1635288170000&_x_zm_rtaid=mQhLrMU1RpW_nM-WnTOeeQ.1635432705761.3b2d11c97f329fae9313b0dafae27f31&_x_zm_rhtaid=958)
-* [Retrospectivas](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-Sprint-1-Videos)
+* [Retrospectiva]()
+
 
 ### Sprint 2
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Backlog)
-* [Retrospectivas]()
+* [Retrospectiva]()
 
 ### Sprint 3
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-3---Backlog)
-* [Retrospectivas]()
+* [Retrospectiva]()
 
