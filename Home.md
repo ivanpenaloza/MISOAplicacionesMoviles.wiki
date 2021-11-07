@@ -10,4 +10,4 @@
 | Wenceslao Crhistopher Paez Chavez          | w.paezc@uniandes.edu.co    |
 
 ### Importante:
-En el tablero de Jira aún no figuran las historias en la columna TODO dado que estas se incluirán cuando se de inicio al Sprint1. De momento todas las historias están en el Backlog en sus respectivos sprints. 
+En el tablero de Jira ya no figuran las historias del Sprint 1 en la columna DONE dado que dicho sprint ya fue concluido. Si se desea ver este Sprint 1 visitar [https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/reports/burndown](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/reports/burndown) y seleccionar Sprint 1
