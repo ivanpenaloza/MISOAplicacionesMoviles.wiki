@@ -16,6 +16,7 @@
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-1---Backlog)
 * [Reunión semana 1](https://uniandes-edu-co.zoom.us/rec/play/TAfmuQ2y7GXTptgYjk736E_2PLYUT27NQU5Vmw6knN6gX3cCzTeEn5LwQWCzDYBzoF8Zn34wzYxTTyJQ.iR9NCuaBkvMCI2us?startTime=1635288170000&_x_zm_rtaid=mQhLrMU1RpW_nM-WnTOeeQ.1635432705761.3b2d11c97f329fae9313b0dafae27f31&_x_zm_rhtaid=958)
 * [Reunión semana 2](https://uniandes-edu-co.zoom.us/rec/share/5c7IUG8P36w874Jh-YvREw9MhRtybhU8n4yBommMiKTk1t1Mt-bYTC6gfDKmWVpo.c4ZX3HM_pNUwqFum?startTime=1635893655000)
+* [Resultado pruebas](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Resultado-estrategia-de-pruebas-Sprint-1)
 * [Retrospectiva]()
 
 
