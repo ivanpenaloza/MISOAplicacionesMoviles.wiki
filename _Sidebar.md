@@ -9,6 +9,7 @@
 
 ### Documentos
 * [Contrato de equipo](https://docs.google.com/document/d/12CQ0UeyWqVKA0YrMXp-42FoLNmoafYy1asMad1J7POY/edit?usp=sharing)
+* [Arquitectura](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Arquitectura)
 * [Estrategia de pruebas](https://docs.google.com/document/d/1gZ_tSqUW_vE1_bo0CKmEUF_E_YubbfE1t_Kr6aNG2vQ/edit?usp=sharing)
 
 
