@@ -11,9 +11,13 @@
 
 | Id   | Nombre                                              | Pruebas de aceptación manuales |  Pruebas de sistema manuales |    Pruebas E2E Espresso|                                                                                          
 | ---- | --------------------------------------------------- | ---------- |---------- |---------- |
-| [HU01](https://ionicagile.atlassian.net/browse/NCPRJCT-102) | |**Ok** |No aplica|**Ok** |
-| [HU02](https://ionicagile.atlassian.net/browse/NCPRJCT-103) | |**Bug** |No aplica|**Ok** |
-| [HU03](https://ionicagile.atlassian.net/browse/NCPRJCT-104) | |**Ok** |No aplica|**Ok** |
-| [HU16](https://ionicagile.atlassian.net/browse/NCPRJCT-120) | |No aplica|**Ok** |**Ok**|
+| [HU01](https://ionicagile.atlassian.net/browse/NCPRJCT-102) |Consultar catálogo de álbumes |**Ok** |No aplica|**Ok** |
+| [HU02](https://ionicagile.atlassian.net/browse/NCPRJCT-103) | Consultar la información detallada de un álbum|**Bug** |No aplica|**Ok** |
+| [HU03](https://ionicagile.atlassian.net/browse/NCPRJCT-104) |Consultar el listado de artistas |**Ok** |No aplica|**Ok** |
+| [HU16](https://ionicagile.atlassian.net/browse/NCPRJCT-120) |Crear view de navegación |No aplica|**Ok** |**Ok**|
 
+### Reporte de Issues
+| Origen | Nuevo Issue  | Nombre                                              |
+| ---- | --------------------------------------------------- | ------|
+| [HU02](https://ionicagile.atlassian.net/browse/NCPRJCT-103) | [NCPRJCT-122](https://ionicagile.atlassian.net/browse/NCPRJCT-122) | Formato de releaseDate incorrecto en el detalle de álbum|
 
