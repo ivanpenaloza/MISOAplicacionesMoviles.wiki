@@ -1,6 +1,6 @@
 # Sprint 1 - Backlog
 
-El backlog de historias de usuario se pueden encontrar en el siguiente link en Jira [Sprint 1](https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/backlog). 
+En el tablero de Jira ya no figuran las historias del Sprint 1 en la columna DONE dado que dicho sprint ya fue concluido. Si se desea ver este Sprint 1 visitar https://ionicagile.atlassian.net/jira/software/projects/NCPRJCT/boards/2/reports/burndown y seleccionar Sprint 1
 
 Tambien decidimos incluir la tabla de historias de usuario con sus respectivos links en Jira. En cada historia de usuario en Jira se encuentra el resumen y el diseño asociado.
 
