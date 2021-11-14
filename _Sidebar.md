@@ -23,6 +23,8 @@
 
 ### Sprint 2
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Backlog)
+* [Reunion semana 1](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636498252000)
+* [Reunion semana 2]()
 * [Retrospectiva]()
 
 ### Sprint 3
