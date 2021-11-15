@@ -19,6 +19,7 @@
 * [Reunión semana 2](https://uniandes-edu-co.zoom.us/rec/share/5c7IUG8P36w874Jh-YvREw9MhRtybhU8n4yBommMiKTk1t1Mt-bYTC6gfDKmWVpo.c4ZX3HM_pNUwqFum?startTime=1635893655000)
 * [Resultado pruebas](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Resultado-estrategia-de-pruebas-Sprint-1)
 * [Retrospectiva](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636497825000)
+* [Informes] ()
 
 
 ### Sprint 2
