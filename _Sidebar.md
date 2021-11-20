@@ -21,6 +21,7 @@
 * [Retrospectiva](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636497825000)
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-1)
 * [Reflexion Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-1)
+* [Velocidad Sprint 1]()
 
 
 
@@ -32,6 +33,8 @@
 * [Reunion semana 2](https://uniandes-edu-co.zoom.us/rec/share/gEPKR32pQS_HTqnKAgadRkBqmF2h01b7VImmArHzAwXcK8Tv4IRECHtxbYvdcESs.nxpgvQhvdy8aAJPe?startTime=1637275701000)
 * [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-de-perfilamiento)
 * [Retrospectiva]()
+* [Reflexion Sprint 2]()
+* [Velocidad Sprint 2]()
 
 ### Sprint 3
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-3---Backlog)
