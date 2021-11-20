@@ -21,7 +21,7 @@
 * [Retrospectiva](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636497825000)
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-1)
 * [Reflexion Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-1)
-* [Velocidad Sprint 1]()
+* [Velocidad Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-1)
 
 
 
