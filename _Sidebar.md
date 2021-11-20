@@ -27,7 +27,7 @@
 * [Arquitectura](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Arquitectura-Sprint-2)
 * [Estrategia de pruebas](https://docs.google.com/document/d/1gZ_tSqUW_vE1_bo0CKmEUF_E_YubbfE1t_Kr6aNG2vQ/edit?usp=sharing)
 * [Reunion semana 1](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636498252000)
-* [Reunion semana 2]()
+* [Reunion semana 2](https://uniandes-edu-co.zoom.us/rec/share/gEPKR32pQS_HTqnKAgadRkBqmF2h01b7VImmArHzAwXcK8Tv4IRECHtxbYvdcESs.nxpgvQhvdy8aAJPe?startTime=1637275701000)
 * [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-de-perfilamiento)
 * [Retrospectiva]()
 
