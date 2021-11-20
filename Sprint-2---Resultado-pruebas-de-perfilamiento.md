@@ -29,4 +29,4 @@ La comparativa se realiza en el momento de listar los álbumes.
 * Consumo memoria **139MB**
 ![https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/xiaomi-mem.png](https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/xiaomi-mem.png)
 
-Todos las pruebas de perfilamiento son aceptadas por tener bajo consumo de recursos.
+Todas las pruebas de perfilamiento son aceptadas por tener bajo consumo de recursos.
