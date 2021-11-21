@@ -33,10 +33,7 @@
 * [Reunion semana 2](https://uniandes-edu-co.zoom.us/rec/share/gEPKR32pQS_HTqnKAgadRkBqmF2h01b7VImmArHzAwXcK8Tv4IRECHtxbYvdcESs.nxpgvQhvdy8aAJPe?startTime=1637275701000)
 * [Resultado pruebas automatizadas y manuales](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-automatizadas-y-manuales)
 * [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-de-perfilamiento)
-* [Retrospectiva del Sprint 2(Pendiente)]()
-* [BurnDown Chart y otros informes(Pendiente)]()
-* [Reflexion Sprint 2(Pendiente)]()
-* [Velocidad Sprint 2(Pendiente)]()
+
 
 ### Sprint 3
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-3---Backlog)
