@@ -9,5 +9,5 @@
 
 ### Buenas prácticas para evitar ANRs
 
-* Se implementan corrutinas para los llamados http y se regresa al hilo principal para el pintado de los view. [Commit](https://github.com/ivan1016017/MISOAplicacionesMoviles/commit/63601e23d856e1404474238bfe323b38d5ea8a51)
+* Se implementan corrutinas para los llamados http y se regresa al hilo principal para el pintado del view. [Commit](https://github.com/ivan1016017/MISOAplicacionesMoviles/commit/63601e23d856e1404474238bfe323b38d5ea8a51)
 
