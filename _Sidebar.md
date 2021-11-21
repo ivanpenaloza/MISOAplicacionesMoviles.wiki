@@ -5,7 +5,7 @@
 * [Diseño UX/UI](https://www.figma.com/proto/lKQIfIM0D3jlHGf0ItZdbu/MusicApp)
 * [Reunión Inception Semana 1](https://uniandes-edu-co.zoom.us/rec/share/rQ_s3iGCeiEP9oBoijnCmFdA7tsROibCgTWVQeyg9mgJ5i2-CYbEJUaRwaU9__Rf.LFib4liFJuhF9wPS?startTime=1634514460000)
 * [Reunión Inception Semana 2](https://uniandes-edu-co.zoom.us/rec/share/eq-NsV6dgkE656dstq0j5umTonh8-HTMO1W2yBb3RkDqDTMlCKG8GPCCiTL3u9zc.CeAqImDdpX1rhnIo?startTime=1634683000000)
-* [Retrospectiva Inception](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-Inception)
+* [Retrospectiva del Inception](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-Inception)
 
 ### Documentos
 * [Contrato de equipo](https://docs.google.com/document/d/12CQ0UeyWqVKA0YrMXp-42FoLNmoafYy1asMad1J7POY/edit?usp=sharing)
@@ -18,7 +18,7 @@
 * [Reunión semana 1](https://uniandes-edu-co.zoom.us/rec/play/TAfmuQ2y7GXTptgYjk736E_2PLYUT27NQU5Vmw6knN6gX3cCzTeEn5LwQWCzDYBzoF8Zn34wzYxTTyJQ.iR9NCuaBkvMCI2us?startTime=1635288170000&_x_zm_rtaid=mQhLrMU1RpW_nM-WnTOeeQ.1635432705761.3b2d11c97f329fae9313b0dafae27f31&_x_zm_rhtaid=958)
 * [Reunión semana 2](https://uniandes-edu-co.zoom.us/rec/share/5c7IUG8P36w874Jh-YvREw9MhRtybhU8n4yBommMiKTk1t1Mt-bYTC6gfDKmWVpo.c4ZX3HM_pNUwqFum?startTime=1635893655000)
 * [Resultado pruebas](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Resultado-estrategia-de-pruebas-Sprint-1)
-* [Retrospectiva](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636497825000)
+* [Retrospectiva del Sprint 1](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636497825000)
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-1)
 * [Reflexion Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-1)
 * [Velocidad Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-1)
@@ -33,7 +33,7 @@
 * [Reunion semana 2](https://uniandes-edu-co.zoom.us/rec/share/gEPKR32pQS_HTqnKAgadRkBqmF2h01b7VImmArHzAwXcK8Tv4IRECHtxbYvdcESs.nxpgvQhvdy8aAJPe?startTime=1637275701000)
 * [Resultado pruebas automatizadas y manuales](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-automatizadas-y-manuales)
 * [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-de-perfilamiento)
-* [Retrospectiva(Pendiente)]()
+* [Retrospectiva del Sprint 2(Pendiente)]()
 * [BurnDown Chart y otros informes(Pendiente)]()
 * [Reflexion Sprint 2(Pendiente)]()
 * [Velocidad Sprint 2(Pendiente)]()
