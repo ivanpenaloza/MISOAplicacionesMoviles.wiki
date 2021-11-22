@@ -37,7 +37,7 @@
 * [Informe micro-optimizaciones y ANRs](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Micro-optimizaciones-y-buenas-pr%C3%A1cticas-para-evitar-ANRs)
 ***
 * [Retrospectiva del Sprint 2]()
-* [BurnDown Chart y otros informes]()
+* [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-2)
 * [Reflexión Sprint 1]()
 * [Velocidad Sprint 1]()
 
