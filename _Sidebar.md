@@ -38,8 +38,8 @@
 ***
 * [Retrospectiva del Sprint 2]()
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-2)
-* [Reflexión Sprint 1]()
-* [Velocidad Sprint 1]()
+* [Reflexión Sprint 2]()
+* [Velocidad Sprint 2](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-2)
 
 ### Sprint 3
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-3---Backlog)
