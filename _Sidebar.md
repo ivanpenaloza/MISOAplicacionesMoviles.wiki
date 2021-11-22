@@ -21,7 +21,7 @@
 ***
 * [Retrospectiva del Sprint 1](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636497825000)
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-1)
-* [Reflexion Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-1)
+* [Reflexión Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-1)
 * [Velocidad Sprint 1](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-1)
 
 
@@ -30,8 +30,8 @@
 * [Sprint Backlog](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Backlog)
 * [Arquitectura](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Arquitectura-Sprint-2)
 * [Estrategia de pruebas](https://docs.google.com/document/d/187SJfsl-LX1cvfnKOb4MLk9bvQ9p2BuGk7EZrDNzpK8/edit?usp=sharing)
-* [Reunion semana 1](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636498252000)
-* [Reunion semana 2](https://uniandes-edu-co.zoom.us/rec/share/gEPKR32pQS_HTqnKAgadRkBqmF2h01b7VImmArHzAwXcK8Tv4IRECHtxbYvdcESs.nxpgvQhvdy8aAJPe?startTime=1637275701000)
+* [Reunión semana 1](https://uniandes-edu-co.zoom.us/rec/share/aMDoDf_JDr81YLN0hbZVFsVDBYiX1zjFYClIsUYPUWLkpeFr9B3LfI-Y1kPgmp6E.I6CXB6D9BQzUyuxH?startTime=1636498252000)
+* [Reunión semana 2](https://uniandes-edu-co.zoom.us/rec/share/gEPKR32pQS_HTqnKAgadRkBqmF2h01b7VImmArHzAwXcK8Tv4IRECHtxbYvdcESs.nxpgvQhvdy8aAJPe?startTime=1637275701000)
 * [Resultado pruebas automatizadas y manuales](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-automatizadas-y-manuales)
 * [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-de-perfilamiento)
 * [Informe micro-optimizaciones y ANRs](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Micro-optimizaciones-y-buenas-pr%C3%A1cticas-para-evitar-ANRs)
