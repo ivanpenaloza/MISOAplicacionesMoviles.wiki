@@ -36,7 +36,7 @@
 * [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-2---Resultado-pruebas-de-perfilamiento)
 * [Informe micro-optimizaciones y ANRs](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Micro-optimizaciones-y-buenas-pr%C3%A1cticas-para-evitar-ANRs)
 ***
-* [Retrospectiva del Sprint 2]()
+* [Retrospectiva del Sprint 2](https://uniandes-edu-co.zoom.us/rec/share/WKSlrBsN7wDHnNTFZUY8hTWG8QI1op_2phwQOBKOn1FWINWlMOznRp1_JPSFW3Qd.bD4jLcWEieV0DRIk?startTime=1637709473000)
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-2)
 * [Reflexión Sprint 2](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-2)
 * [Velocidad Sprint 2](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-2)
