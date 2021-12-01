@@ -48,3 +48,8 @@
 * [Pruebas E2E](https://youtu.be/3optr4qDPAk)
 * [Retrospectiva]()
 
+***
+* [Retrospectiva del Sprint 3](https://uniandes-edu-co.zoom.us/rec/share/WKSlrBsN7wDHnNTFZUY8hTWG8QI1op_2phwQOBKOn1FWINWlMOznRp1_JPSFW3Qd.bD4jLcWEieV0DRIk?startTime=1637709473000)
+* [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-2)
+* [Reflexión Sprint 3](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-2)
+* [Velocidad Sprint 3](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-2)
