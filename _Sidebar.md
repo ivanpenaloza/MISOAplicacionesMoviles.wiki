@@ -49,7 +49,6 @@
 * [Retrospectiva]()
 
 ***
-* [Retrospectiva del Sprint 3]()
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-3)
 * [Reflexión Sprint 3](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-3)
 * [Velocidad Sprint 3](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-3)
