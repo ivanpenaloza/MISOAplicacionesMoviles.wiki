@@ -48,6 +48,7 @@
 * [Reunión semana 1](https://uniandes-edu-co.zoom.us/rec/share/15O7raG-WLtCMhoVeCPrwtqeWsLLHy5r7NMjf-5Wmm_JLc82C9RfZ-8UIn-yXzme._HorqPY_-6O68ByO?startTime=1638065390000)
 * [Reunión semana 2](https://uniandes-edu-co.zoom.us/rec/share/eyX0JMbxg6Hi8IQx4mbHT08ilWG0YxKG2l1UK58zfLR1-OsZ4IaPeXjOMtU8yFaw.4xudjizCy9wDOOX-?startTime=1638312869000)
 * [Resultados pruebas E2E](https://youtu.be/3optr4qDPAk)
+* [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-3---Resultado-pruebas-de-perfilamiento)
 * [Retrospectiva del Sprint 3 y final](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-del-Sprint-3-y-final)
 
 ***
