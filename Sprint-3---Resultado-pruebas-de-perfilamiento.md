@@ -16,3 +16,12 @@ Se puede observar que al momento de abrir las actividades para ambas historias d
 * Asociar track a álbum - Activity
 ![https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/hua-white-2.png](https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/hua-white-2.png)
 
+
+# Perfilamiento en equipo **Xiaomi Note 9**
+Se puede observar que al momento de abrir las actividades para ambas historias de usuario, el uso de memoria se mantiene constante alrededor de los **140MB**. No se tienen picos de uso de CPU mayores al 7%.
+* Crear álbum - Activity
+![https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint-3-xiaomi1.png](https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint-3-xiaomi1.png)
+* Asociar track a álbum - Activity
+[https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint3-xiaomi2.png](https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint3-xiaomi2.png)
+
+
