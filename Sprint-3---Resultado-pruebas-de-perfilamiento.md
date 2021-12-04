@@ -22,6 +22,6 @@ Se puede observar que al momento de abrir las actividades para ambas historias d
 * Crear álbum - Activity
 ![https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint-3-xiaomi1.png](https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint-3-xiaomi1.png)
 * Asociar track a álbum - Activity
-[https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint3-xiaomi2.png](https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint3-xiaomi2.png)
+![https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint3-xiaomi2.png](https://github.com/ivan1016017/MISOAplicacionesMoviles/blob/main/images/sprint3-xiaomi2.png)
 
 
