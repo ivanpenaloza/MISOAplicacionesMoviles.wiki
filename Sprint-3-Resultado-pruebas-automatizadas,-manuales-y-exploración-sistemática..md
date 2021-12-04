@@ -46,7 +46,11 @@ Resultados:
 
 
 ### Reporte de Issues
-Ninguno fue reportado
+| Origen | Nuevo Issue  | Nombre                                              |
+| ---- | --------------------------------------------------- | ------|
+| [HU07](https://ionicagile.atlassian.net/browse/NCPRJCT-107) | [NCPRJCT-124](https://ionicagile.atlassian.net/browse/NCPRJCT-124) |Boton flotante en dispositivos Huawei y Xiaomi |
+| [HU02](https://ionicagile.atlassian.net/browse/NCPRJCT-103) | [NCPRJCT-125](https://ionicagile.atlassian.net/browse/NCPRJCT-125) |No se visualiza el listado de tracks |
+| [HU08](https://ionicagile.atlassian.net/browse/NCPRJCT-106) | [NCPRJCT-126](https://ionicagile.atlassian.net/browse/NCPRJCT-126) | Duplicidad al momento de crear album|
 
 
 
