@@ -49,10 +49,11 @@
 * [Reunión semana 2](https://uniandes-edu-co.zoom.us/rec/share/eyX0JMbxg6Hi8IQx4mbHT08ilWG0YxKG2l1UK58zfLR1-OsZ4IaPeXjOMtU8yFaw.4xudjizCy9wDOOX-?startTime=1638312869000)
 * [Resultado pruebas automatizadas, manuales y exploración sistemática](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-3-Resultado-pruebas-automatizadas,-manuales-y-exploraci%C3%B3n-sistem%C3%A1tica.)
 * [Resultado pruebas de perfilamiento](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Sprint-3---Resultado-pruebas-de-perfilamiento)
+* [Resultado pruebas de Accesibilidad](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Accesibilidad)
 * [Retrospectiva del Sprint 3 y final](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Retrospectiva-del-Sprint-3-y-final)
 
 ***
 * [BurnDown Chart y otros informes](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Burndown-Charts-y-otros-informes-Sprint-3)
 * [Reflexión Sprint 3](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Reflexion-del-Sprint-3)
 * [Velocidad Sprint 3](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Velocidad-Sprint-3)
-* [Pruebas de Accesibilidad](https://github.com/ivan1016017/MISOAplicacionesMoviles/wiki/Accesibilidad)
+
